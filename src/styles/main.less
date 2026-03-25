@@ -1,0 +1,52 @@
+@fontePrincipal: Roboto, sans-serif;
+@fonteDoTitulo: Lobster, cursive;
+@primary-color: #1f2f3f;
+@secondary-color: #07076d;
+@bg-color: #aac0c5;
+
+body {
+    background-color: @bg-color;
+    font-family: @fontePrincipal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+    h1 {
+        font-family: @fonteDoTitulo;
+        font-size: 3em;
+        color: @primary-color;
+        margin-bottom: 20px;
+    }
+
+    #numero-sorte {
+        font-size: 80px;
+        color: @secondary-color;
+        font-weight: bold;
+        margin: 20px 0;
+    }
+
+    button {
+        background-color: @primary-color;
+        color: white;
+        border: none;
+        padding: 10px 25px;
+        font-size: 18px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background 0.3s;
+
+        &:hover {
+            background-color: darken(@primary-color, 10%);
+        }
+    }
+}
